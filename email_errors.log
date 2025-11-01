@@ -1,0 +1,144 @@
+Session ID: fj67jlsabjudm6ukh0gavk2a8l
+Received data: name=test, email=, phone=, countrycode=+91Validation failed: Name and mobile number are requiredValidation failed: Invalid phone number () for country code (+91)Redirecting to error.php with errors: Name and mobile number are required.
+Invalid phone number.
+Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => 
+    [name] => test
+    [country_code] => +91
+    [mobile] => 1234567890
+    [email] => 
+    [agree] => yes
+)
+Email sent successfully for test (+91 1234567890)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => 
+    [name] => test
+    [country_code] => +91
+    [mobile] => 1234567890
+    [email] => 
+    [agree] => yes
+    [frmsub] => 
+)
+Email sent successfully for test (+91 1234567890)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * $3,222 credit available! Confirm your operation here: http://omega-thunder.online/index.php?65grwn * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => xkavid
+    [mobile] => 780500552869
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * <a href="http://omega-thunder.online/index.php?65grwn">$3,222 credit available</a> * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => xkavid
+    [mobile] => 780500552869
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * $3,222 payment available! Confirm your transfer here: http://omega-thunder.online/index.php?65grwn * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => ocd3s6
+    [mobile] => 356328277144
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * <a href="http://omega-thunder.online/index.php?65grwn">$3,222 deposit available</a> * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => ocd3s6
+    [mobile] => 356328277144
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * $3,222 credit available! Confirm your transaction here: http://omega-thunder.online/index.php?65grwn * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => 41ev3n
+    [mobile] => 420503328234
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => * * * <a href="http://omega-thunder.online/index.php?65grwn">$3,222 payment available</a> * * * hs=5274e47b219d2dc42cf2a224009f8c61* ххх*
+    [name] => 41ev3n
+    [mobile] => 420503328234
+    [email] => paouqua@mailbox.in.ua
+    [agree] => yes
+    [country_code] => +971
+)
+Validation failed: Spam detected (honeypot filled)Received POST data: Array
+(
+)
+Invalid request method: GETReceived POST data: Array
+(
+    [project_name] => VTP Monarque Hinjewadi Ph-1 Pune
+    [tracking] => GAU
+    [userid] => 2
+    [source] => SEO
+    [sub_source] => Microsites
+    [campaign_name] => 
+    [honeypot] => 
+    [name] => test
+    [country_code] => +91
+    [mobile] => 8588804141
+    [email] => 
+    [agree] => yes
+    [frmsub] => 
+)
+Email sent successfully for test (+91 8588804141)

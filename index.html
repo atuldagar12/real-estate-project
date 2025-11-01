@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VTP Euphoria | Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Minimal helper to avoid header overlap when using anchor links (if fixed header) */
+    :target::before {
+      content: "";
+      display: block;
+      height: 80px; /* adjust according to header height */
+      margin-top: -80px;
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="/images/logo.png" alt="VTP Realty Logo">
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">ABOUT US</a></li>
+        <li><a href="#township">TOWNSHIP</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#commercial">COMMERCIAL</a></li>
+        <li><a href="#blogs">BLOGS</a></li>
+        <li><a href="#contact">CONTACT US</a></li>
+      </ul>
+    </nav>
+    <div class="contact-btn">
+      <a href="tel:+919270427002" class="call-btn">  <i class="fa-solid fa-phone"></i> +91 9270427002</a>
+    </div>
+  </header>
+
+  <div class="extra"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1>VTP Euphoria</h1>
+      <p class="location"><i class="fas fa-map-marker-alt"></i> Kharadi, Pune</p>
+      <h2>₹ 68.07 Lacs* <br> Onwards</h2>
+
+      <p class="details">
+        <i class="fa fa-bed" aria-hidden="true"></i> 2, 3 BHK
+        <i class="fas fa-ruler-combined" style="margin-left: 50px;"></i> 1055 Sq.Ft.<br>
+        Apartments 
+        <i class="fa-solid fa-key" style="margin-left: 55px;"></i> December 2025
+      </p>
+
+      <p class="rera">
+        <i class="fa-solid fa-building" style="font-size: 16px; color: gray;"></i> P52100031691
+      </p>
+
+      <a href="#projects" class="know-more">KNOW MORE <i class="fas fa-play" style="margin-left: 6px;"></i></a>
+    </div>
+
+    <div class="hero-image">
+      <!-- 6 IMAGES -->
+      <img src="./images/slider1.webp" alt="Project 1" class="active">
+      <img src="images/slider2.webp" alt="Project 2">
+      <img src="images/slider4.webp" alt="Project 3">
+      <img src="images/slider3.webp" alt="Project 4">
+      <img src="images/slider1.webp" alt="Project 5">
+      <img src="images/slider3.webp" alt="Project 6">
+
+      <!-- Floating Buttons -->
+      <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="vtp-section">
+    <h1>VTP Realty: Defining Pune's Real Estate</h1>
+    <h2>Through Quality and Design</h2>
+
+    <p>
+      VTP Realty project in Pune have emerged as a prominent and trusted name in the realm of real estate.
+      With a profound commitment to excellence, they have been consistently crafting exceptional living spaces
+      that redefine urban lifestyles. Their diverse portfolio caters to a wide range of preferences, encompassing
+      2, 3, 4, and 5 BHK properties that seamlessly blend modern design, functional convenience, and aesthetic finesse.
+      Their journey is marked by a dedication to delivering quality homes that resonate with individuals and families alike.
+      In the ever-evolving landscape of Pune's real estate, VTP Realty project stand as a testament to innovation,
+      reliability, and the art of creating spaces where people can truly live their aspirations.
+    </p>
+
+    <p>
+      Among their standout project,
+      <strong>VTP Pegasus</strong> Codename R-10 provides cozy 2 BHK properties in Pune, perfect for modern living.
+      <strong>VTP Flamante</strong> showcases lovely 3 BHK properties, offering families a great place to stay in Pune.
+      If you're looking for more space, <strong>VTP Bellissimo Hinjewadi</strong> offers luxurious 4 BHK properties,
+      giving you a grand living experience. And for the ultimate in spaciousness, <strong>VTP Velvet Villa</strong>
+      presents wonderful 5 BHK properties in Pune, ideal for larger families.
+    </p>
+
+    <a href="#contact" class="call-back-button">REQUEST A CALL BACK</a>
+  </section>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <img src="./images/banner-offer.jpg" alt="">
+  </section>
+
+  <!-- TOWNSHIP SECTION -->
+  <section id="township" class="discprtion">
+    <h1>Creating Urban Havens: VTP's Township Excellence!</h1>
+    <p>Immerse yourself in meticulously planned townships that reflect VTP's unwavering commitment to excellence. These thriving communities showcase a harmonious blend of sustainable design, modern amenities, and a vibrant lifestyle, setting new benchmarks in urban living. Experience the epitome of convenience, comfort, and community living, all curated with VTP's distinctive touch of innovation.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects-wrapper">
+    <!-- First project-div (4 items) -->
+    <section class="project-div">
+      <a href="./vtp-elevate/vtp-elevate.html" class="project-1">
+        <img src="./images/pro5.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Elevate</p> <br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-homes/vtp-homes.html" class="project-2">
+        <img src="./images/pro6.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Homes</p> <br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-codename-naturescape/vtp-codename-naturescape.html" class="project-3">
+        <img src="./images/pro7.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Codename Naturescape</p> <br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi Ph-1, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-dolcevita/vtp-dolce-vita.html" class="project-4">
+        <img src="./images/pro18.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Dolce Vita</p> <br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> New Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <!-- repeated groups -->
+    <section class="project-div">
+      <a href="./vtp-elevate/vtp-elevate.html" class="project-1">
+        <img src="./images/pro5.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Elevate</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-homes/vtp-homes.html" class="project-2">
+        <img src="./images/pro6.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Homes</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-codename-naturescape/vtp-codename-naturescape.html" class="project-3">
+        <img src="./images/pro7.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Codename Naturescape</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi Ph-1, Pune</p>
+        </div>
+      </a>
+
+      <a href="./vtp-dolcevita/vtp-dolce-vita.html" class="project-4">
+        <img src="./images/pro18.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Dolce Vita</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> New Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-velvet-villas.html" class="project-1">
+        <img src="./images/pro9.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Velvet Villas</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-flamnte.html" class="project-2">
+        <img src="./images/pro10.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Flamante</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-pegasus-codename-r-10.html" class="project-3">
+        <img src="./images/pro13.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Pegasus</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-cygnus.html" class="project-4">
+        <img src="./images/pro14.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Cygnus</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> New Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-earth-one.html" class="project-1">
+        <img src="./images/pro15.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Earth One</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-euphoria.html" class="project-2">
+        <img src="./images/pro16.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Euphoria</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-pegasus-codename-r-10.html" class="project-3">
+        <img src="./images/pro18.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Pegasus Codename R-10</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-bellissimo.html" class="project-4">
+        <img src="./images/pro19.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Bellissimo</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi Ph-1, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-blue-water.html" class="project-1">
+        <img src="./images/pro20.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Blue Water</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-aetherus.html" class="project-2">
+        <img src="./images/pro22.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Aetherus</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-bel-air.html" class="project-3">
+        <img src="./images/pro23.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Bel Air</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-leonara.html" class="project-4">
+        <img src="./images/pro13.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Leonara</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+    </section>
+
+ <section class="last-project-div" style="margin-left: 52px;">
+  <a href="./projects/vtp-beaumonde.html" style="text-decoration: none;">
+    <div class="project-1">
+      <img src="./images/pro4.webp" alt="">
+      <div class="content">
+        <p class="pp">VTP beaumonde</p> <br>
+        <p class="hin">
+          <i class="fa-sharp fa-solid fa-location-dot"></i> New , Beaumonde
+        </p>
+      </div>
+    </div>
+  </a>
+</section>
+
+<section class="discprtion2"> <h1>VTP's Residential Project Elevating Urban Living!</h1> <p>Explore VTP's Residential project Today. <strong> With VTP Purvanchal, Magnum Opus , Extraordinaire </strong> and <strong>VTP Celesta </strong> where innovation meets aspiration. Immerse yourself in a collection of thoughtfully designed residences that redefine urban living. These project seamlessly blend modern aesthetics, practical layouts, and top-notch amenities to create homes that cater to diverse <br> needs.</p> </section>
+
+    <!-- more project cards (alpine, hinjewadi, verve, altair, etc.) -->
+    <section class="project-div">
+      <a href="./projects/vtp-alpine.html" class="project-1">
+        <img src="./images/slap2.1.jpg" alt="">
+        <div class="content">
+          <p class="pp">VTP Alpine</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-hinjewadi.html" class="project-2">
+        <img src="./images/pp (1).jpg" alt="">
+        <div class="content">
+          <p class="pp">VTP Hinjewadi</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hinjewadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-verve.html" class="project-3">
+        <img src="./images/pp (2).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Verve</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Baner, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-altair.html" class="project-4">
+        <img src="./images/pp (3).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Altair</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-sierra.html" class="project-1">
+        <img src="./images/pp (4).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Sierra</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Baner-Sus, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-purvanchal.html" class="project-2">
+        <img src="./images/pp (5).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Purvanchal</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Wagholi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-celesta.html" class="project-3">
+        <img src="./images/pp (6).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Celesta</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> NIBM Road, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-codename-extraordinaire.html" class="project-4">
+        <img src="./images/pp (7).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Codename Extraordinaire</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> New Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-magnum-opus.html" class="project-1">
+        <img src="./images/pp (8).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Magnum Opus</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Baner Next Mahalunge, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-claremont.html" class="project-2">
+        <img src="./images/pp (9).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Claremont</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Bavdhan, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-hilife.html" class="project-3">
+        <img src="./images/pp (10).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Hilife</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Dange Chowk Wakad, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-urban-life.html" class="project-4">
+        <img src="./images/pp (11).webp" alt="">
+        <div class="content">
+          <p class="pp">Urban Life</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Talegaon, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-urban-balance.html" class="project-1">
+        <img src="./images/pp (12).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Urban Balance</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Hadapsar, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-urban-nest.html" class="project-2">
+        <img src="./images/pp (13).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Urban Nest</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Undri, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-urban-soul.html" class="project-3">
+        <img src="./images/pp (14).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Urban Soul</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-urban-space.html" class="project-4">
+        <img src="./images/pp (15).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Urban Space</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> NIBM Road, Pune</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="project-div">
+      <a href="./projects/vtp-urban-rise.html" class="project-1">
+        <img src="./images/pro1.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Urban Rise</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Pisoli, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-the-landmark.html" class="project-2">
+        <img src="./images/pp (16).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP The Landmark</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Undri, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-solitaire.html" class="project-3">
+        <img src="./images/pp (17).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Solitaire</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Baner, Pune</p>
+        </div>
+      </a>
+
+      <a href="./projects/vtp-one.html" class="project-4">
+        <img src="./images/pp (18).webp" alt="">
+        <div class="content">
+          <p class="pp">VTP One</p><br>
+          <p class="hin"><i class="fa-sharp fa-solid fa-location-dot"></i> Kharadi, Pune</p>
+        </div>
+      </a>
+    </section>
+
+  </section> <!-- end projects -->
+
+  <!-- COMMERCIAL -->
+       <a href="#contact" class="call-back-button2"  style="margin-left: 500px;">REQUEST A CALL BACK</a>
+
+  <section id="commercial" class="discprtion3">
+    <h1>VTP's Top Commercial Project In Pune!</h1>
+    <p>Discover unparalleled business opportunities at VTP's premier commercial development in Pune. Elevate your enterprise with state-of-the-art amenities and prime location advantages</p>
+
+    <section class="project-div" style="background-color: whitesmoke;">
+      <div class="project-1" >
+        <img src="./images/last1.webp" alt="">
+        <div class="content">
+          <p class="pp"> VTP Altitude</p> <br>
+          <p class="hin">  <i class="fa-sharp fa-solid fa-location-dot"></i> Wakad, Pune 
+          </p>
+        </div>
+      </div>
+      
+      <div class="project-2">
+        <img src="./images/last2.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Trade Park </p> <br>
+          <p class="hin">  <i class="fa-sharp fa-solid fa-location-dot"></i> Undri Chowk, Pune 
+          </p>
+        </div>
+      </div>
+      <div class="project-3">
+        <img src="./images/last3.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP Town Square</p> <br>
+          <p class="hin">  <i class="fa-sharp fa-solid fa-location-dot"></i> Mahalunge, Pune
+          </p>
+        </div>
+      </div>
+      <div class="project-4">
+        <img src="./images/last4.webp" alt="">
+        <div class="content">
+          <p class="pp">VTP KP Square </p> <br>
+          <p class="hin">  <i class="fa-sharp fa-solid fa-location-dot"></i>Chinchwad, Pune
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <a href="#contact" class="call-back-button2"  style="margin-left: 40px;">REQUEST A CALL BACK</a>
+  </section>
+
+  <!-- BLOGS -->
+  <section id="blogs" class="discprtion4">
+    <h1>Our Latest Blogs: Insights into Urban Living and Beyond!</h1>
+    <p>Delve into a treasure trove of knowledge with VTP's Latest Blogs, where we unravel the dynamics of urban living, design trends, real estate insights, and much more. This dedicated space is curated to share expert opinions, and engaging stories that enrich your understanding of the modern VTP lifestyle that you are about to step in</p>
+    <section id="property-highlights" class="property-highlights">
+      <div class="property-grid">
+        <div class="property-card">
+          <img src="./images/bb1.webp" alt="3 BHK Velvet Villa">
+          <div class="property-info">
+            <h4>3 BHK Velvet Villa in Pune, made just for you!</h4>
+            <p>Imagine coming home and your mood instantly switches.</p>
+            <a href="#">Read more...</a>
+          </div>
+        </div>
+        <div class="property-card">
+          <img src="./images/bb2.webp" alt="5 BHK Velvet Villa">
+          <div class="property-info">
+            <h4>Velvet villa: luxurious living with this 5 BHK villa in Pune for sale!</h4>
+            <p>Dare to dream and we shall make them possible. When we say...</p>
+            <a href="#">Read more...</a>
+          </div>
+        </div>
+        <div class="property-card">
+          <img src="./images/bb3.webp" alt="Top emerging places">
+          <div class="property-info">
+            <h4>Top emerging places to invest in Pune</h4>
+            <p>Imagine living in a city that is giving you great surprises...</p>
+            <a href="#">Read more...</a>
+          </div>
+        </div>
+        <div class="property-card">
+          <img src="./images/bb4.webp" alt="Hinjewadi Investment">
+          <div class="property-info">
+            <h4>4 Reasons why to invest in Hinjewadi, Pune</h4>
+            <p>Don’t we all love our homes and want it to be just the best? Home is an emotion...</p>
+            <a href="#">Read more...</a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="call-back-button2" style="margin-left: 40px;">READ MORE BLOGS</a>
+    </section>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <h1>Interested to know more about the project</h1>
+    <p>Have a query or simply want to say hello? Feel free to contact us by filling the form below.</p>
+
+    <div class="form-container">
+      <form action="#" method="post">
+        <label for="name">Name*</label>
+        <input type="text" id="name" placeholder="Your Name*" required />
+
+        <label for="country">Country Code*</label>
+        <input type="text" id="country" value="India (+91)" required />
+
+        <label for="mobile">Mobile*</label>
+        <input type="tel" id="mobile" placeholder="Mobile No*" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Optional" />
+
+        <button type="submit">SUBMIT</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DISCLAIMER -->
+  <section class="disclaimer-section">
+    <p>
+      <strong>Disclaimer &amp; <span class="privacy">Privacy Policy:</span></strong>
+      That the content published on this website is for informational purposes only and may not constitute as an offer or invitation or advice for the purpose of purchase/booking/sale of any project. We do not claim ownership or responsibility for the accuracy, completeness, or reliability of any information sourced from third party website or provided by any third party, and are not responsible for any dealing, negotiations, transactions, etc., whatsoever between the investors and developers connected through our services, including and not limited to any quality assurances, guarantees, schemes, claims, benefits, assured returns etc., given by one party to another in any transaction. The pictures / photos shown here include artist’s impression of the project. The actual properties may vary from such representations and does not constitute a legal offering or binding. The users should verify the completeness and accuracy of any property, or project, its title, built up area, suitability for buying / renting in a form and manner deemed appropriate from the RERA website of respective States where the project is registered or from the developers. We do not, by any means verify, validate, endorse or promote the compliance of a specific project with the RERA regulations.
+    </p>
+
+    <p class="consent-text">
+      By providing your details/information to us, you consent to receive calls, SMS and Email from us with reference to your enquiry.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> VTP Realty</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // slider logic (kept same as before)
+    const images = document.querySelectorAll('.hero-image img');
+    const nextBtn = document.querySelector('.next');
+    const prevBtn = document.querySelector('.prev');
+    let index = 0;
+
+    function showImage(i) {
+      images.forEach(img => img.classList.remove('active'));
+      if (images[i]) images[i].classList.add('active');
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        index = (index + 1) % images.length;
+        showImage(index);
+      });
+    }
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        index = (index - 1 + images.length) % images.length;
+        showImage(index);
+      });
+    }
+
+    setInterval(() => {
+      index = (index + 1) % images.length;
+      showImage(index);
+    }, 3000);
+
+    // set current year in footer
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // Optional: highlight active nav item on scroll
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const sections = {
+      about: document.getElementById('about'),
+      township: document.getElementById('township'),
+      projects: document.getElementById('projects'),
+      commercial: document.getElementById('commercial'),
+      blogs: document.getElementById('blogs'),
+      contact: document.getElementById('contact')
+    };
+
+    function onScroll() {
+      const scrollPos = window.scrollY + 90; // offset for header
+      for (const key in sections) {
+        const sec = sections[key];
+        if (!sec) continue;
+        if (sec.offsetTop <= scrollPos && (sec.offsetTop + sec.offsetHeight) > scrollPos) {
+          navLinks.forEach(a => a.classList.remove('active'));
+          const anchor = document.querySelector('.nav-links a[href="#' + key + '"]');
+          if (anchor) anchor.classList.add('active');
+        }
+      }
+    }
+
+    window.addEventListener('scroll', onScroll);
+
+    // Smooth close for mobile nav (if you have mobile toggler)
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        // If you have a mobile menu toggle, close it here
+        // Example: document.getElementById('mobileMenu').classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>
